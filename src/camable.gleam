@@ -30,6 +30,7 @@ pub fn main() {
         "
       let assert Ok(parsed) = tom.parse(config)
       let assert Ok(toml) = tom.get(parsed, ["person"])
+      
       echo toml
       Nil
     }
